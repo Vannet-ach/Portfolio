@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 70px; color-scheme: dark; }
+  body {
+    @apply bg-bg font-sans text-[#e8ecff] leading-relaxed;
+    background-image:
+      radial-gradient(900px 500px at 85% -5%, #3b1fa8aa, transparent),
+      radial-gradient(700px 500px at -10% 10%, #0b5cd855, transparent);
+    background-attachment: fixed;
+  }
+}
+
+@layer components {
+  .gt { @apply bg-gradient-to-r from-brand-a to-brand-b bg-clip-text text-transparent; }
+  .btn { @apply inline-block rounded-full bg-gradient-to-r from-brand-a to-brand-b px-6 py-2.5 text-sm font-medium text-white shadow-[0_0_24px_#14b8ff44]; }
+  .btn-o { @apply rounded-full border border-line px-6 py-2.5 text-sm font-medium inline-block hover:border-brand-a; }
+  .eye { @apply text-xs font-semibold uppercase tracking-[0.2em] text-brand-a; }
+  .chip { @apply rounded-full border border-line bg-[#0d1840] px-3 py-0.5 text-xs text-[#c9d3ff]; }
+  .card { @apply rounded-2xl border border-line bg-card p-5; }
+}
